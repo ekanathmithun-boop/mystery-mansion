@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mystery Mansion Showdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mystery Mansion Showdown</h1>
+    <div id="game-container">
+        <div id="team-select">
+            <h2>Select Your Team</h2>
+            <select id="team-number">
+                <option value="1">Team 1</option>
+                <option value="2">Team 2</option>
+                <option value="3">Team 3</option>
+                <option value="4">Team 4</option>
+            </select>
+            <button onclick="startGame()">Start Game</button>
+        </div>
+        <div id="mystery-area" style="display:none;">
+            <div id="timer"></div>
+            <div id="mystery-title"></div>
+            <div id="mystery-story"></div>
+            <div id="mystery-clues"></div>
+            <div id="mystery-suspects"></div>
+            <input type="text" id="suspect-input" placeholder="Enter suspect name">
+            <button onclick="submitSuspect()">Submit Suspect</button>
+            <div id="result"></div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
